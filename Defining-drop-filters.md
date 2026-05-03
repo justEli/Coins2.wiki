@@ -1,5 +1,3 @@
-# Basics
-
 Every event within a drop has a filter, and that filter has a few different aspects. The settings within these aspects are different for every event. Here are the most common aspects:
 - `initiator`: The trigger for the event to occur, like a player, entity or it could even be anything for some events.
 - `target`: The target of the event, like an entity that was hit, a block that was mined, or an advancement that was completed.
