@@ -143,7 +143,13 @@ location:
 ```
 
 ## potion_brew
-TODO
+```yml
+location:
+  disabled-worlds: List<String>
+  cooldown:
+    cap-amount: Boolean
+    duration: TimeString
+```
 
 ## recipe_unlock
 ```yml
