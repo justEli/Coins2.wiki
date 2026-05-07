@@ -4,7 +4,7 @@ Every event within a drop has a filter, and that filter has a few different aspe
 - `location`: The location where the event occured at. 
 
 Down here are all the available filter options for all events. When a `List<String>` is left empty (`[]`), it means that *any* will be accepted.
-> Last updated on May 4, 2026.
+> Last updated on May 7, 2026.
 ## advancement_done
 ```yml
 initiator:
