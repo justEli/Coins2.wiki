@@ -79,9 +79,9 @@ location:
 ```yml
 initiator:
   any: Boolean # set to false to prevent this drop to trigger if there is no initiator entity
-  type: List<String> # 'minecraft:player', 'minecraft:skeleton', or [] if accepting any (also natural death)
-  action: List<String> # 'projectile' and/or 'stabbing', or [] if accepting any
   permission: String
+  type: List<String> # 'minecraft:player', 'minecraft:skeleton', or [] if accepting any (also natural death)
+  # (not yet added) action: List<String> # 'projectile' and/or 'stabbing', or [] if accepting any
 target:
   type: List<String> # entity types
   category: List<String> # passive, hostile, tameable, from_spawner, from_split, etc.
