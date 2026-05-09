@@ -17,7 +17,7 @@ target:
 location:
   disabled-worlds: List<String>
 ```
-
+# Event types
 ## block_break
 Entity (initiator) broke or mined a block (target).
 ```yml
