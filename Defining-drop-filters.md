@@ -8,7 +8,7 @@ Currently supported event types are: advancement_done, block_break, crop_harvest
 Down here are all the available filter options for all events. When a `List<String>` is left empty (`[]`), it means that *any* will be accepted.
 > Last updated on May 9, 2026.
 
-# Event types
+# Event type filters
 ## advancement_done
 Player (initiator) completed an advancement (target).
 ```yml
