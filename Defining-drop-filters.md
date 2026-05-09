@@ -6,6 +6,7 @@ Every event within a drop has a filter, and that filter has a few different aspe
 Down here are all the available filter options for all events. When a `List<String>` is left empty (`[]`), it means that *any* will be accepted.
 > Last updated on May 7, 2026.
 ## advancement_done
+Player (initiator) completed an advancement (target).
 ```yml
 initiator:
   permission: String
@@ -16,6 +17,7 @@ location:
 ```
 
 ## block_break
+Entity (initiator) broke or mined a block (target).
 ```yml
 initiator:
   type: List<String> # 'minecraft:player' and/or 'minecraft:enderman'
@@ -32,6 +34,7 @@ location:
 ```
 
 ## crop_harvest
+Entity (initiator) broke a fully grown crop (target).
 ```yml
 initiator:
   type: List<String> # 'minecraft:player' and/or 'minecraft:villager'
@@ -46,6 +49,7 @@ location:
 ```
 
 ## entity_breed
+Entity (initiator) bred two animals to form a baby (target).
 ```yml
 initiator:
   type: List<String> # 'minecraft:player', or [] if accepting any
@@ -61,6 +65,7 @@ location:
 ```
 
 ## entity_catch
+Player (initiator) catched a type of fish (target).
 ```yml
 initiator:
   permission: String
@@ -76,6 +81,7 @@ location:
 ```
 
 ## entity_death
+Entity (initiator) killed another entity (target), **or** natural death (no initiator) killed an entity (target).
 ```yml
 initiator:
   any: Boolean # set to false to prevent this drop to trigger if there is no initiator entity
@@ -96,6 +102,7 @@ location:
 ```
 
 ## entity_tame
+Entity (initiator) tamed a tameable animal (target).
 ```yml
 initiator:
   permission: String
@@ -110,6 +117,7 @@ location:
 ```
 
 ## item_enchant
+Player (initiator) enchanted an item (target) using an enchantment table.
 ```yml
 initiator:
   permission: String
@@ -123,6 +131,7 @@ location:
 ```
 
 ## item_repair
+Player (initiator) repaired an item (target) using an anvil.
 ```yml
 initiator:
   permission: String
@@ -136,6 +145,7 @@ location:
 ```
 
 ## loot_chest_open
+Player (initiator) opened a loot chest (target) where loot was generated.
 ```yml
 initiator:
   permission: String
@@ -144,6 +154,7 @@ location:
 ```
 
 ## potion_brew
+Potion (target) finished brewing (no initiator).
 ```yml
 location:
   disabled-worlds: List<String>
@@ -153,6 +164,7 @@ location:
 ```
 
 ## recipe_unlock
+Player (initiator) unlocked a new recipe (target). Can be multiple at a time.
 ```yml
 initiator:
   permission: String
