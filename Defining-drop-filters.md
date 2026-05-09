@@ -1,10 +1,12 @@
 Every event within a drop has a filter, and that filter has a few different aspects. The settings within these aspects are different for every event. Here are the most common aspects:
 - `initiator`: The trigger for the event to occur, like a player, entity or it could even be anything for some events.
 - `target`: The target of the event, like an entity that was hit, a block that was mined, or an advancement that was completed.
-- `location`: The location where the event occured at. 
+- `location`: The location where the event occured at.
+
+Currently supported event types are: advancement_done, block_break, crop_harvest, entity_breed, entity_catch, entity_death, entity_tame, item_enchant, item_repair, loot_chest_open, potion_brew, and recipe_unlock.
 
 Down here are all the available filter options for all events. When a `List<String>` is left empty (`[]`), it means that *any* will be accepted.
-> Last updated on May 7, 2026.
+> Last updated on May 9, 2026.
 ## advancement_done
 Player (initiator) completed an advancement (target).
 ```yml
@@ -65,7 +67,7 @@ location:
 ```
 
 ## entity_catch
-Player (initiator) catched a type of fish (target).
+Player (initiator) catched an item or type of fish (target).
 ```yml
 initiator:
   permission: String
