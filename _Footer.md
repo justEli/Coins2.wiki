@@ -1,0 +1,1 @@
+Discord: https://plugin.coins.community/discord
