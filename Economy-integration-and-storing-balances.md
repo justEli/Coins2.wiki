@@ -12,7 +12,7 @@ currencies:
       storage: 'file'
 ```
 
-Another example for currencies.yml to store balances to SQL:
+Another example for currencies.yml to store balances to SQL. Supported SQL engines are currently MySQL and MariaDB.
 ```yml
 storage:
   sql:
