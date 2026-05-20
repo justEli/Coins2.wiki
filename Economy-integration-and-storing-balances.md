@@ -16,9 +16,8 @@ Another example for currencies.yml to store balances to SQL. Supported SQL engin
 ```yml
 storage:
   sql:
-    host: 'localhost'
-    port: 3306
-    database: 'coins'
+    enabled: true
+    url: 'jdbc:mysql://localhost:3306/coins'
     username: 'eli'
     password: 'p4ssw0rd'
 
