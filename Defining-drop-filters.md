@@ -37,6 +37,18 @@ location:
     duration: TimeString
 ```
 
+## block_place
+Entity (initiator) placed down a block (target).
+```yml
+initiator:
+  type: List<String> # 'minecraft:player' and/or 'minecraft:enderman'
+  permission: String
+target:
+  type: List<String> # block types
+location:
+  disabled-worlds: List<String>
+```
+
 ## crop_harvest
 Entity (initiator) broke a fully grown crop (target).
 ```yml
